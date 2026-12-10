@@ -5,7 +5,7 @@
 - Structure: banner, concise summary, selected work, my skills, current focus, connect.
 - Banner: Variant 1, Layered Glass, selected in the design discussion.
 - Visual direction: near-black and charcoal, restrained cyan accents, white typography, geometric glass panels.
-- Use native Markdown for headings, descriptions, skills and links; graphics for the banner and useful project visuals.
+- Use native Markdown for project descriptions, skills and links. The banner and summary use coordinated image assets; the summary is an editable SVG panel with the full wording in alt text, as requested in the visual refinement.
 - GitHub controls the surrounding theme and native text styling. Avoid inline CSS, scripts and layouts that rely on fixed desktop columns.
 - Use vertical content flow on narrow screens. Verify dark and light themes before finishing.
 - No sample projects, invented metrics, unsupported skill claims or unverified contact destinations in the published profile.
@@ -14,7 +14,7 @@
 
 1. **Complete — foundation:** inspect repository; archive the old README and all 17 existing assets; replace the live README with a minimal title and hidden section markers; establish asset directories and record this plan.
 2. **Complete — banner:** add the exact selected desktop Layered Glass artwork as an optimized JPEG plus a matching mobile companion; inspect previews at 850 px and 350 px; embed with responsive picture markup and descriptive alt text. See `docs/banner-production.md` for dimensions, provenance and validation boundaries.
-3. **Complete — summary:** add the user-approved two-sentence introduction directly below the banner as native Markdown.
+3. **Complete — summary:** present the user-approved introduction in a dark SVG panel with cyan accents, separate desktop/mobile layouts and the full wording in alt text. Original wording is preserved.
 4. **Next — selected work:** review repositories, select three, build a compact flagship visual, and verify descriptions and links.
 5. **Pending — skills and current focus:** group supported skills and add two or three current priorities.
 6. **Pending — assembly and contact:** add verified contact links; refine spacing, separators and image sizing.
@@ -26,6 +26,7 @@ Proceed one step at a time. Steps 1 through 3 are complete. Projects, skills, fo
 
 - `README.md`: public profile.
 - `assets/banner/`: optimized desktop and mobile Layered Glass banner assets.
+- `assets/summary/`: editable desktop and mobile SVG summary panels.
 - `assets/projects/`: verified project visuals (empty foundation in Step 1).
 - `docs/profile-redesign.md`: accepted decisions and progress.
 - `archive/pre-redesign/README.md`: exact previous README.

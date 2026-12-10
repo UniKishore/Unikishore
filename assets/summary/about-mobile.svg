@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-labelledby="title desc">
+<title id="title">About Kishore</title>
+<desc id="desc">I’m <tspan font-weight="600" fill="#edf4f7">Kishore</tspan>, a software engineer building practical applications, tools, and automation. I’m exploring how AI and intelligent systems can solve real-world problems.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1820"/><stop offset="1" stop-color="#0d1117"/></linearGradient><linearGradient id="accent" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#28e4ed"/><stop offset="1" stop-color="#087a88"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="599" height="339" rx="14" fill="url(#bg)" stroke="#253a43"/>
+<rect x="0.5" y="30" width="4" height="280" rx="2" fill="url(#accent)"/>
+<text x="36" y="43" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="3" fill="#53dbe5">ABOUT ME</text>
+<path d="M490 35h52m-52 0 12-8m-12 8 12 8" fill="none" stroke="#205969" stroke-width="1.5"/>
+<text x="36" y="92" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="500" fill="#edf4f7">I’m Kishore, a software engineer</text>
+<text x="36" y="128" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="500" fill="#edf4f7">building practical applications,</text>
+<text x="36" y="164" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="500" fill="#edf4f7">tools, and automation.</text>
+<text x="36" y="226" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="400" fill="#b9c7d0">I’m exploring how AI and</text>
+<text x="36" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="400" fill="#b9c7d0">intelligent systems can solve</text>
+<text x="36" y="298" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="400" fill="#b9c7d0">real-world problems.</text>
+</svg>
