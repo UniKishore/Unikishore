@@ -13,19 +13,19 @@
 ## Implementation sequence
 
 1. **Complete — foundation:** inspect repository; archive the old README and all 17 existing assets; replace the live README with a minimal title and hidden section markers; establish asset directories and record this plan.
-2. **Next — banner:** retrieve the exact selected Layered Glass candidate, prepare an optimized image, verify wording and readability, then embed with descriptive alt text. The selected candidate has not yet been added to this repository.
-3. **Pending — summary:** write two or three concise sentences supported by the user's actual work.
+2. **Complete — banner:** add the exact selected desktop Layered Glass artwork as an optimized JPEG plus a matching mobile companion; inspect previews at 850 px and 350 px; embed with responsive picture markup and descriptive alt text. See `docs/banner-production.md` for dimensions, provenance and validation boundaries.
+3. **Next — summary:** write two or three concise sentences supported by the user's actual work.
 4. **Pending — selected work:** review repositories, select three, build a compact flagship visual, and verify descriptions and links.
 5. **Pending — skills and current focus:** group supported skills and add two or three current priorities.
 6. **Pending — assembly and contact:** add verified contact links; refine spacing, separators and image sizing.
 7. **Pending — validation:** inspect GitHub rendering, narrow-screen readability, both themes, spelling, image loading and all links; report the final state.
 
-Proceed one step at a time. Step 1 publishes only the requested reset and foundation; it does not implement later content stages.
+Proceed one step at a time. Steps 1 and 2 are complete. Summary, projects, skills, focus and contact content remain for their assigned stages.
 
 ## Files
 
 - `README.md`: public profile.
-- `assets/banner/`: finalized banner assets (empty foundation in Step 1).
+- `assets/banner/`: optimized desktop and mobile Layered Glass banner assets.
 - `assets/projects/`: verified project visuals (empty foundation in Step 1).
 - `docs/profile-redesign.md`: accepted decisions and progress.
 - `archive/pre-redesign/README.md`: exact previous README.

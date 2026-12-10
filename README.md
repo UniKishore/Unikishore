@@ -1,6 +1,7 @@
-# Kishore
-
-<!-- SECTION: banner — selected Layered Glass variant; prepared in Step 2. -->
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/banner/layered-glass-mobile.jpg">
+  <img src="./assets/banner/layered-glass-desktop.jpg" width="100%" alt="Kishore (@UniKishore) — Software Engineering, AI and Intelligent Systems. Cyan layered glass panels on a dark background.">
+</picture>
 
 <!-- SECTION: summary — concise, verified introduction; written in Step 3. -->
 
