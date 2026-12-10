@@ -13,7 +13,7 @@
 <!-- Project content is editable HTML. Icons are decorative SVGs; update text and links below when projects change. -->
 
 <table width="100%">
-<tr><td width="1000" valign="top">
+<tr><td width="100%" valign="top">
 
 <p><sub>01 &nbsp; / &nbsp; MULTI-AGENT SYSTEMS</sub></p>
 <h3><img src="./assets/projects/trading-icon.svg" width="26" height="26" alt=""> &nbsp;<a href="https://github.com/UniKishore/Equity-Trading-Simulation">Equity Trading Simulation</a></h3>
@@ -26,7 +26,7 @@
 </table>
 
 <table width="100%">
-<tr><td width="1000" valign="top">
+<tr><td width="100%" valign="top">
 
 <p><sub>02 &nbsp; / &nbsp; DEVELOPER TOOLS</sub></p>
 <h3><img src="./assets/projects/nativeshift-icon.svg" width="26" height="26" alt=""> &nbsp;<a href="https://github.com/UniKishore/Nativeshift">NativeShift</a></h3>
@@ -39,7 +39,7 @@
 </table>
 
 <table width="100%">
-<tr><td width="1000" valign="top">
+<tr><td width="100%" valign="top">
 
 <p><sub>03 &nbsp; / &nbsp; AGENTIC AUTOMATION</sub></p>
 <h3><img src="./assets/projects/engineering-icon.svg" width="26" height="26" alt=""> &nbsp;<a href="https://github.com/UniKishore/Engineering_team">Engineering Team</a></h3>
@@ -75,7 +75,7 @@
 ## Current focus
 
 <table width="100%">
-<tr><td width="1000" valign="top">
+<tr><td width="100%" valign="top">
 
 <p><strong><img src="./assets/projects/engineering-icon.svg" width="22" height="22" alt=""> &nbsp;Multi-agent workflows</strong><br>
 Exploring how specialized agents can coordinate research, coding, and automation.</p>
@@ -89,4 +89,14 @@ Building useful tools and simulations that connect AI capabilities to real-world
 </td></tr>
 </table>
 
-<!-- SECTION: connect — verified contact links; completed in Step 6. -->
+## Connect
+
+<table width="100%">
+<tr><td width="100%" valign="top">
+
+<h3><img src="./assets/connect/connect-icon.svg" width="26" height="26" alt=""> &nbsp;Let’s build something useful.</h3>
+<p>Interested in software engineering, AI, or multi-agent systems? Connect with me on LinkedIn or send me an email.</p>
+<p><a href="https://www.linkedin.com/in/kishore1573/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp; <a href="mailto:jayakishore322@gmail.com"><strong>Email ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/UniKishore?tab=repositories"><strong>Explore my GitHub →</strong></a></p>
+
+</td></tr>
+</table>

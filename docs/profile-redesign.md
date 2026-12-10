@@ -17,10 +17,10 @@
 3. **Complete — summary:** present the user-approved introduction in a dark SVG panel with cyan accents, separate desktop/mobile layouts and the full wording in alt text. Original wording is preserved.
 4. **Complete — selected work:** present the user's chosen Equity Trading Simulation, NativeShift and Engineering Team repositories as three consistent, full-width entries. Project names, descriptions, highlights, stack labels and links are editable HTML in README.md; only small decorative cyan icons are images.
 5. **Complete — skills and current focus:** add four editable skill groups supported by featured-repository documentation/code and three concise focus areas aligned with those projects. Use native HTML tables, inline technology labels and existing cyan icons; avoid proficiency ratings and unsupported technologies.
-6. **Next — assembly and contact:** add verified contact links; refine spacing, separators and image sizing.
-7. **Pending — validation:** inspect GitHub rendering, narrow-screen readability, both themes, spelling, image loading and all links; report the final state.
+6. **Complete — assembly and contact:** add an editable Connect card with a matching cyan link icon and user-confirmed LinkedIn/email destinations and the GitHub repositories link. Replace fixed table-cell width hints with percentage widths, retain the six-section order and consistent heading/spacing patterns. The user explicitly supplied the public email and LinkedIn URL.
+7. **Next — validation:** inspect GitHub rendering, narrow-screen readability, both themes, spelling, image loading and all links; report the final state.
 
-Proceed one step at a time. Steps 1 through 5 are complete. Contact, final assembly and full rendering validation remain.
+Proceed one step at a time. Steps 1 through 6 are complete. Full browser rendering and final validation remain.
 
 ## Files
 
@@ -30,6 +30,8 @@ Proceed one step at a time. Steps 1 through 5 are complete. Contact, final assem
 - `assets/projects/`: small decorative SVG icons; no project text is embedded in images.
 - `docs/selected-work.md`: editing guidance and source references for project descriptions.
 - `docs/skills-and-focus.md`: evidence and maintenance guidance for skills and current focus.
+- `assets/connect/`: decorative cyan connection icon.
+- `docs/contact-and-layout.md`: contact provenance and assembly checks.
 - `docs/profile-redesign.md`: accepted decisions and progress.
 - `archive/pre-redesign/README.md`: exact previous README.
 - `archive/pre-redesign/assets/`: exact previous asset blobs, keeping relative image references usable in the archived README.
