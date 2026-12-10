@@ -1,58 +1,59 @@
-<!-- Add assets/github-banner.png, then uncomment the image.
-<img src="./assets/github-banner.png" width="100%" alt="UniKishore - Engineering ideas into reality">
--->
+<img src="./assets/github-banner.webp" width="1200" alt="UniKishore. Engineering ideas into reality. A developer looks out over an emerald cityscape.">
 
-# UniKishore
+<p>
+  <img src="./assets/brand-logo.webp" width="64" align="left" alt="Emerald K monogram">
+  <strong>UniKishore</strong><br>
+  Software engineering · AI &amp; intelligent systems<br>
+  <a href="https://github.com/UniKishore?tab=repositories">Repositories</a> ·
+  <a href="https://github.com/UniKishore#js-contribution-activity">Activity</a>
+</p>
 
-**Engineering ideas into reality.**  
-Software engineering � Generative AI � Agentic systems
-
-[Repositories](https://github.com/UniKishore?tab=repositories) � [GitHub activity](https://github.com/UniKishore#js-contribution-activity)
+<br clear="both">
 
 ## About Me
 
-I'm Kishore, a software engineer exploring intelligent systems and building applications that solve practical problems.
+I’m Kishore, a software engineer exploring intelligent systems and building applications that solve practical problems.
 
 ## What I Build
 
-| Software Engineering | AI & Generative AI | Agentic Systems |
-| --- | --- | --- |
-| Applications, APIs, and backend systems | LLM applications, RAG, and AI-powered tools | Multi-agent workflows and automation |
-
-## Tech Stack
-
-<!-- Confirm this list against the projects chosen for publication. -->
-**Languages** � Python, Java  
-**Frameworks** � Spring Boot, React  
-**Databases** � PostgreSQL, MySQL  
-**Tools** � Docker, Git
+- **Software engineering** · Applications, APIs, and backend systems
+- **AI & generative AI** · LLM applications and retrieval-augmented generation
+- **Agentic systems** · Multi-agent workflows and automation
 
 ## Featured Projects
 
-<!-- Add the supplied artwork to assets/. Pair each project with its verified repository.
-| <img src="./assets/project-ai.png" width="240" alt="Neon circuit illustration of a brain"> | <img src="./assets/project-trading.png" width="240" alt="Glowing chart with rising bars"> | <img src="./assets/project-devops.png" width="240" alt="Blue gear on a circuit board"> |
-| --- | --- | --- |
-| **AI Chat Assistant** | **Equity Trading Simulator** | **DevOps Automation** |
-| Chat interface for LLM and RAG experiments. | Backtesting and trading simulation. | Deployment and workflow automation. |
--->
+<!-- The artwork illustrates project categories. Add verified repository links when selecting projects. -->
+<table>
+  <tr>
+    <td><img src="./assets/project-ai.webp" width="180" alt="Neon brain illustration"></td>
+    <td><strong>AI Assistants</strong><br>LLM interfaces and retrieval-augmented generation</td>
+  </tr>
+  <tr>
+    <td><img src="./assets/project-trading.webp" width="180" alt="Emerald and orange trading chart"></td>
+    <td><strong>Trading Simulators</strong><br>Backtesting and simulation</td>
+  </tr>
+  <tr>
+    <td><img src="./assets/project-devops.webp" width="180" alt="Blue gear on a circuit board"></td>
+    <td><strong>DevOps Automation</strong><br>Deployment and workflow automation</td>
+  </tr>
+</table>
 
-[Browse repositories ](https://github.com/UniKishore?tab=repositories)
+[Browse repositories →](https://github.com/UniKishore?tab=repositories)
+
+## Tech Stack
+
+**Languages** · Python, Java  
+**Frameworks** · Spring Boot, React  
+**Data & tools** · PostgreSQL, MySQL, Docker, Git
 
 ## Currently Exploring
 
-- Advanced LLM applications
-- Multi-agent systems
-- System design and backend architecture
+Advanced LLM applications · Multi-agent systems · System design
 
 ## GitHub Activity
 
-[View contributions ](https://github.com/UniKishore#js-contribution-activity)
+[View contributions →](https://github.com/UniKishore#js-contribution-activity)
 
-## Let's Connect
+## Let’s Connect
 
-[Find me on GitHub](https://github.com/UniKishore)  
-<!-- Add confirmed LinkedIn, email, and portfolio links here. -->
-
-<!-- Add the supplied footer accent when available:
-<img src="./assets/footer-accent.png" width="100%" alt="">
--->
+[Find me on GitHub](https://github.com/UniKishore)
