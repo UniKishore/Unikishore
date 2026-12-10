@@ -1,36 +1,13 @@
-<img src="./assets/github-banner.webp" width="100%" alt="UniKishore — Engineering ideas into reality. Software Engineer exploring AI and intelligent systems.">
+# Kishore
 
-<p align="center"><a href="https://github.com/UniKishore?tab=repositories">Explore repositories</a> &nbsp; · &nbsp; <a href="https://github.com/UniKishore#js-contribution-activity">GitHub activity</a></p>
+<!-- SECTION: banner — selected Layered Glass variant; prepared in Step 2. -->
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/about-mobile.svg">
-  <img src="./assets/about-panel.svg" width="100%" alt="About Me. I’m Kishore, a software engineer exploring intelligent systems, building applications, and solving practical problems.">
-</picture>
+<!-- SECTION: summary — concise, verified introduction; written in Step 3. -->
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/build-mobile.svg">
-  <img src="./assets/build-panel.svg" width="100%" alt="What I Build. Software engineering, applications, APIs and backend systems. AI and generative AI, LLM applications and RAG. Agentic systems and automation.">
-</picture>
+<!-- SECTION: selected-work — one flagship and two supporting projects; curated in Step 4. -->
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg">
-  <img src="./assets/stack-panel.svg" width="100%" alt="Tech Stack. Python, Java, Spring Boot, React, PostgreSQL, MySQL, Docker, Git.">
-</picture>
+<!-- SECTION: my-skills — grouped, verified skills; completed in Step 5. -->
 
-<img src="./assets/projects-heading.svg" width="100%" alt="Featured Projects">
+<!-- SECTION: current-focus — two or three specific priorities; completed in Step 5. -->
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/projects-mobile.svg">
-  <img src="./assets/projects-desktop.svg" width="100%" alt="Project design previews. AI Assistants with Python, LangChain and RAG. Trading Simulators with Java, Spring Boot and React. DevOps Automation with Python, Docker and Git.">
-</picture>
-
-<p align="right"><a href="https://github.com/UniKishore?tab=repositories">Browse repositories →</a></p>
-
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/exploring-mobile.svg">
-  <img src="./assets/exploring-panel.svg" width="100%" alt="Currently Exploring. Advanced LLM applications, multi-agent systems, and system design.">
-</picture>
-
-<a href="https://github.com/UniKishore"><img src="./assets/footer-panel.svg" width="100%" alt="Let’s Connect. Building, learning, experimenting — one commit at a time. Visit UniKishore on GitHub."></a>
-
-<!-- Project cards currently illustrate categories. Add verified repository links and contact details during the content pass. -->
+<!-- SECTION: connect — verified contact links; completed in Step 6. -->

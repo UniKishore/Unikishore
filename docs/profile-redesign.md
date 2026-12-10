@@ -1,0 +1,38 @@
+# Profile redesign
+
+## Accepted direction
+
+- Structure: banner, concise summary, selected work, my skills, current focus, connect.
+- Banner: Variant 1, Layered Glass, selected in the design discussion.
+- Visual direction: near-black and charcoal, restrained cyan accents, white typography, geometric glass panels.
+- Use native Markdown for headings, descriptions, skills and links; graphics for the banner and useful project visuals.
+- GitHub controls the surrounding theme and native text styling. Avoid inline CSS, scripts and layouts that rely on fixed desktop columns.
+- Use vertical content flow on narrow screens. Verify dark and light themes before finishing.
+- No sample projects, invented metrics, unsupported skill claims or unverified contact destinations in the published profile.
+
+## Implementation sequence
+
+1. **Complete — foundation:** inspect repository; archive the old README and all 17 existing assets; replace the live README with a minimal title and hidden section markers; establish asset directories and record this plan.
+2. **Next — banner:** retrieve the exact selected Layered Glass candidate, prepare an optimized image, verify wording and readability, then embed with descriptive alt text. The selected candidate has not yet been added to this repository.
+3. **Pending — summary:** write two or three concise sentences supported by the user's actual work.
+4. **Pending — selected work:** review repositories, select three, build a compact flagship visual, and verify descriptions and links.
+5. **Pending — skills and current focus:** group supported skills and add two or three current priorities.
+6. **Pending — assembly and contact:** add verified contact links; refine spacing, separators and image sizing.
+7. **Pending — validation:** inspect GitHub rendering, narrow-screen readability, both themes, spelling, image loading and all links; report the final state.
+
+Proceed one step at a time. Step 1 publishes only the requested reset and foundation; it does not implement later content stages.
+
+## Files
+
+- `README.md`: public profile.
+- `assets/banner/`: finalized banner assets (empty foundation in Step 1).
+- `assets/projects/`: verified project visuals (empty foundation in Step 1).
+- `docs/profile-redesign.md`: accepted decisions and progress.
+- `archive/pre-redesign/README.md`: exact previous README.
+- `archive/pre-redesign/assets/`: exact previous asset blobs, keeping relative image references usable in the archived README.
+
+## Recovery
+
+The pre-redesign main commit is `e59cfa128a3d677767452df53e98163c6207176c`.
+The original README blob is `e9eef2849e706157f62d0ac1e0f95a0c194ae23f`.
+All previous files remain in the archive and Git history. To restore, copy the archived README and assets back to the repository root in a new commit; history rewriting is unnecessary.
