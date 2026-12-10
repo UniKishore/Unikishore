@@ -14,13 +14,13 @@
 
 1. **Complete — foundation:** inspect repository; archive the old README and all 17 existing assets; replace the live README with a minimal title and hidden section markers; establish asset directories and record this plan.
 2. **Complete — banner:** add the exact selected desktop Layered Glass artwork as an optimized JPEG plus a matching mobile companion; inspect previews at 850 px and 350 px; embed with responsive picture markup and descriptive alt text. See `docs/banner-production.md` for dimensions, provenance and validation boundaries.
-3. **Next — summary:** write two or three concise sentences supported by the user's actual work.
-4. **Pending — selected work:** review repositories, select three, build a compact flagship visual, and verify descriptions and links.
+3. **Complete — summary:** add the user-approved two-sentence introduction directly below the banner as native Markdown.
+4. **Next — selected work:** review repositories, select three, build a compact flagship visual, and verify descriptions and links.
 5. **Pending — skills and current focus:** group supported skills and add two or three current priorities.
 6. **Pending — assembly and contact:** add verified contact links; refine spacing, separators and image sizing.
 7. **Pending — validation:** inspect GitHub rendering, narrow-screen readability, both themes, spelling, image loading and all links; report the final state.
 
-Proceed one step at a time. Steps 1 and 2 are complete. Summary, projects, skills, focus and contact content remain for their assigned stages.
+Proceed one step at a time. Steps 1 through 3 are complete. Projects, skills, focus and contact content remain for their assigned stages.
 
 ## Files
 

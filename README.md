@@ -3,7 +3,7 @@
   <img src="./assets/banner/layered-glass-desktop.jpg" width="100%" alt="Kishore (@UniKishore) — Software Engineering, AI and Intelligent Systems. Cyan layered glass panels on a dark background.">
 </picture>
 
-<!-- SECTION: summary — concise, verified introduction; written in Step 3. -->
+I’m Kishore, a software engineer building practical applications, tools, and automation. I’m exploring how AI and intelligent systems can solve real-world problems.
 
 <!-- SECTION: selected-work — one flagship and two supporting projects; curated in Step 4. -->
 
