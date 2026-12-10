@@ -18,9 +18,9 @@
 4. **Complete — selected work:** present the user's chosen Equity Trading Simulation, NativeShift and Engineering Team repositories as three consistent, full-width entries. Project names, descriptions, highlights, stack labels and links are editable HTML in README.md; only small decorative cyan icons are images.
 5. **Complete — skills and current focus:** add four editable skill groups supported by featured-repository documentation/code and three concise focus areas aligned with those projects. Use native HTML tables, inline technology labels and existing cyan icons; avoid proficiency ratings and unsupported technologies.
 6. **Complete — assembly and contact:** add an editable Connect card with a matching cyan link icon and user-confirmed LinkedIn/email destinations and the GitHub repositories link. Replace fixed table-cell width hints with percentage widths, retain the six-section order and consistent heading/spacing patterns. The user explicitly supplied the public email and LinkedIn URL.
-7. **Next — validation:** inspect GitHub rendering, narrow-screen readability, both themes, spelling, image loading and all links; report the final state.
+7. **Partially verified — validation:** live GitHub-rendered HTML, eight image URLs and hashes, three project links, contact destinations and desktop/mobile image-scale previews pass. Full browser desktop/mobile overflow, breakpoint and light/dark visual checks remain blocked: both browser and native computer-use tools report Transport closed. See `docs/final-validation.md`.
 
-Proceed one step at a time. Steps 1 through 6 are complete. Full browser rendering and final validation remain.
+Proceed one step at a time. Steps 1 through 6 are complete. Step 7 has passed its HTTP/source and image-scale checks; full browser rendering validation remains outstanding.
 
 ## Files
 
@@ -32,6 +32,7 @@ Proceed one step at a time. Steps 1 through 6 are complete. Full browser renderi
 - `docs/skills-and-focus.md`: evidence and maintenance guidance for skills and current focus.
 - `assets/connect/`: decorative cyan connection icon.
 - `docs/contact-and-layout.md`: contact provenance and assembly checks.
+- `docs/final-validation.md`: passed checks, evidence boundaries and remaining visual checks.
 - `docs/profile-redesign.md`: accepted decisions and progress.
 - `archive/pre-redesign/README.md`: exact previous README.
 - `archive/pre-redesign/assets/`: exact previous asset blobs, keeping relative image references usable in the archived README.
