@@ -51,8 +51,42 @@
 </td></tr>
 </table>
 
-<!-- SECTION: my-skills — grouped, verified skills; completed in Step 5. -->
+## My skills
 
-<!-- SECTION: current-focus — two or three specific priorities; completed in Step 5. -->
+<table width="100%">
+<tr>
+<td valign="top"><strong>Languages</strong></td>
+<td><code>Python</code> &nbsp; <code>C++17</code></td>
+</tr>
+<tr>
+<td valign="top"><strong>AI &amp; agents</strong></td>
+<td><code>CrewAI</code> &nbsp; <code>OpenAI Agents SDK</code> &nbsp; <code>MCP</code> &nbsp; <code>LLM integration</code></td>
+</tr>
+<tr>
+<td valign="top"><strong>Interfaces &amp; data</strong></td>
+<td><code>Gradio</code> &nbsp; <code>Plotly</code> &nbsp; <code>JSON</code> &nbsp; <code>CSV</code></td>
+</tr>
+<tr>
+<td valign="top"><strong>Engineering tools</strong></td>
+<td><code>Docker</code> &nbsp; <code>CLI workflows</code> &nbsp; <code>Output validation</code> &nbsp; <code>Benchmarking</code></td>
+</tr>
+</table>
+
+## Current focus
+
+<table width="100%">
+<tr><td width="1000" valign="top">
+
+<p><strong><img src="./assets/projects/engineering-icon.svg" width="22" height="22" alt=""> &nbsp;Multi-agent workflows</strong><br>
+Exploring how specialized agents can coordinate research, coding, and automation.</p>
+
+<p><strong><img src="./assets/projects/nativeshift-icon.svg" width="22" height="22" alt=""> &nbsp;Performance engineering</strong><br>
+Investigating Python-to-C++ workflows with output validation and repeatable benchmarks.</p>
+
+<p><strong><img src="./assets/projects/trading-icon.svg" width="22" height="22" alt=""> &nbsp;Practical AI applications</strong><br>
+Building useful tools and simulations that connect AI capabilities to real-world problems.</p>
+
+</td></tr>
+</table>
 
 <!-- SECTION: connect — verified contact links; completed in Step 6. -->
