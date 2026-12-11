@@ -5,7 +5,7 @@
 
 ## About
 
-<p>I&#x27;m Kishore, a software engineer working with Java, Python, and AI. I build applications, developer tools, and automation, with projects spanning multi-agent workflows, LLM integration, and Python-to-C++ performance tooling. I care about clear interfaces, output validation, and tools that are useful in practice.</p>
+<h3>Software engineer by craft. Curious by nature. Driven to build.</h3>
 
 ## Selected work
 
