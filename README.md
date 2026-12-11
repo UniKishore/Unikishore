@@ -3,14 +3,13 @@
   <img src="./assets/banner/layered-glass-desktop.jpg" width="100%" alt="Kishore (@UniKishore) — Software Engineering, AI and Intelligent Systems. Cyan layered glass panels on a dark background.">
 </picture>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/summary/about-mobile.svg">
-  <img src="./assets/summary/about-desktop.svg" width="100%" alt="I’m Kishore, a software engineer building practical applications, tools, and automation. I’m exploring how AI and intelligent systems can solve real-world problems.">
-</picture>
+## About
+
+<p>I&#x27;m Kishore, a software engineer working with Java, Python, and AI. I build applications, developer tools, and automation, with projects spanning multi-agent workflows, LLM integration, and Python-to-C++ performance tooling. I care about clear interfaces, output validation, and tools that are useful in practice.</p>
 
 ## Selected work
 
-<!-- Project content is editable HTML. Icons are decorative SVGs; update text and links below when projects change. -->
+<!-- Featured project blocks are preserved verbatim from the pinned baseline. -->
 
 <table width="100%">
 <tr><td width="100%" valign="top">
@@ -54,40 +53,14 @@
 ## My skills
 
 <table width="100%">
-<tr>
-<td valign="top"><strong>Languages</strong></td>
-<td><code>Python</code> &nbsp; <code>C++17</code></td>
-</tr>
-<tr>
-<td valign="top"><strong>AI &amp; agents</strong></td>
-<td><code>CrewAI</code> &nbsp; <code>OpenAI Agents SDK</code> &nbsp; <code>MCP</code> &nbsp; <code>LLM integration</code></td>
-</tr>
-<tr>
-<td valign="top"><strong>Interfaces &amp; data</strong></td>
-<td><code>Gradio</code> &nbsp; <code>Plotly</code> &nbsp; <code>JSON</code> &nbsp; <code>CSV</code></td>
-</tr>
-<tr>
-<td valign="top"><strong>Engineering tools</strong></td>
-<td><code>Docker</code> &nbsp; <code>CLI workflows</code> &nbsp; <code>Output validation</code> &nbsp; <code>Benchmarking</code></td>
-</tr>
+<tr><td><p><strong>Languages</strong><br><code>Python</code> &nbsp; <code>Java</code> &nbsp; <code>C++</code> &nbsp; <code>JavaScript</code> &nbsp; <code>TypeScript</code> &nbsp; <code>SQL</code></p></td></tr>
+<tr><td><p><strong>Frameworks &amp; runtime</strong><br><code>React</code> &nbsp; <code>Next.js</code> &nbsp; <code>Spring Boot</code> &nbsp; <code>Node.js</code> &nbsp; <code>Tailwind CSS</code></p></td></tr>
+<tr><td><p><strong>AI &amp; LLM</strong><br><code>RAG</code> &nbsp; <code>MCP</code> &nbsp; <code>LangChain</code> &nbsp; <code>LangGraph</code> &nbsp; <code>CrewAI</code> &nbsp; <code>OpenAI Agents SDK</code> &nbsp; <code>Prompt engineering</code> &nbsp; <code>Function calling</code> &nbsp; <code>Embeddings</code> &nbsp; <code>ChromaDB</code> &nbsp; <code>Fine-tuning</code> &nbsp; <code>QLoRA</code></p></td></tr>
 </table>
 
 ## Current focus
 
-<table width="100%">
-<tr><td width="100%" valign="top">
-
-<p><strong><img src="./assets/projects/engineering-icon.svg" width="22" height="22" alt=""> &nbsp;Multi-agent workflows</strong><br>
-Exploring how specialized agents can coordinate research, coding, and automation.</p>
-
-<p><strong><img src="./assets/projects/nativeshift-icon.svg" width="22" height="22" alt=""> &nbsp;Performance engineering</strong><br>
-Investigating Python-to-C++ workflows with output validation and repeatable benchmarks.</p>
-
-<p><strong><img src="./assets/projects/trading-icon.svg" width="22" height="22" alt=""> &nbsp;Practical AI applications</strong><br>
-Building useful tools and simulations that connect AI capabilities to real-world problems.</p>
-
-</td></tr>
-</table>
+<p>I&#x27;m exploring practical uses of generative AI and multi-agent systems in software tools and automation. My interests include reliable LLM integrations, clear ways to validate outputs, and Python-to-C++ performance workflows, with the aim of turning experiments into useful, maintainable applications.</p>
 
 ## Connect
 
