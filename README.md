@@ -60,7 +60,7 @@
 
 ## Current focus
 
-<p>I&#x27;m exploring practical uses of generative AI and multi-agent systems in software tools and automation. My interests include reliable LLM integrations, clear ways to validate outputs, and Python-to-C++ performance workflows, with the aim of turning experiments into useful, maintainable applications.</p>
+<p>Staying curious, thinking beyond the familiar, and making room for ideas that challenge me. Growing with intention and discovering what comes next.</p>
 
 ## Connect
 
