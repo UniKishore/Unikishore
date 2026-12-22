@@ -9,17 +9,17 @@
 
 ## Selected work
 
-<!-- Featured project blocks are preserved verbatim from the pinned baseline. -->
+<!-- Featured projects follow the selected portfolio priority. -->
 
 <table width="100%">
 <tr><td width="100%" valign="top">
 
-<p><sub>01 &nbsp; / &nbsp; MULTI-AGENT SYSTEMS</sub></p>
-<h3><img src="./assets/projects/trading-icon.svg" width="26" height="26" alt=""> &nbsp;<a href="https://github.com/UniKishore/Equity-Trading-Simulation">Equity Trading Simulation</a></h3>
-<p>A multi-agent trading simulation where AI traders with distinct strategies research markets, make simulated trading decisions, and track their portfolios.</p>
-<p><strong>Highlights</strong><br>Market research and MCP tools · Portfolio tracking · Gradio dashboard</p>
-<p><code>Python</code> &nbsp; <code>OpenAI Agents SDK</code> &nbsp; <code>MCP</code> &nbsp; <code>Gradio</code> &nbsp; <code>Plotly</code></p>
-<p><a href="https://github.com/UniKishore/Equity-Trading-Simulation"><strong>Explore repository →</strong></a></p>
+<p><sub>01 &nbsp; / &nbsp; AGENTIC AI &amp; PRICE DISCOVERY</sub></p>
+<h3><img src="./assets/projects/engineering-icon.svg" width="26" height="26" alt=""> &nbsp;<a href="https://github.com/UniKishore/DealScout-AI">DealScout AI</a></h3>
+<p>An AI deal-discovery application combining a fine-tuned Llama price predictor on Modal, retrieval-based estimates, and an LLM tool-calling planner in a React/FastAPI dashboard.</p>
+<p><strong>Highlights</strong><br>Dual-model pricing · Comparable-product evidence · Optional mobile alerts</p>
+<p><code>Python</code> &nbsp; <code>QLoRA</code> &nbsp; <code>RAG</code> &nbsp; <code>Modal</code> &nbsp; <code>React</code> &nbsp; <code>FastAPI</code><br><sub>Local prototype / recorded Demo + configurable Live mode</sub></p>
+<p><a href="https://github.com/UniKishore/DealScout-AI"><strong>Explore repository →</strong></a></p>
 
 </td></tr>
 </table>
@@ -40,12 +40,12 @@
 <table width="100%">
 <tr><td width="100%" valign="top">
 
-<p><sub>03 &nbsp; / &nbsp; AGENTIC AUTOMATION</sub></p>
-<h3><img src="./assets/projects/engineering-icon.svg" width="26" height="26" alt=""> &nbsp;<a href="https://github.com/UniKishore/Engineering_team">Engineering Team</a></h3>
-<p>A CrewAI workflow that coordinates engineering-lead, backend, frontend, and test agents to turn requirements into a Python module, a Gradio interface, and generated unit tests.</p>
-<p><strong>Highlights</strong><br>Requirements-to-design workflow · Specialized agent roles · Docker-backed code execution</p>
-<p><code>Python</code> &nbsp; <code>CrewAI</code> &nbsp; <code>Gradio</code> &nbsp; <code>Docker</code></p>
-<p><a href="https://github.com/UniKishore/Engineering_team"><strong>Explore repository →</strong></a></p>
+<p><sub>03 &nbsp; / &nbsp; MULTI-AGENT SYSTEMS</sub></p>
+<h3><img src="./assets/projects/trading-icon.svg" width="26" height="26" alt=""> &nbsp;<a href="https://github.com/UniKishore/Equity-Trading-Simulation">Equity Trading Simulation</a></h3>
+<p>A multi-agent trading simulation where AI traders with distinct strategies research markets, make simulated trading decisions, and track their portfolios.</p>
+<p><strong>Highlights</strong><br>Market research and MCP tools · Portfolio tracking · Gradio dashboard</p>
+<p><code>Python</code> &nbsp; <code>OpenAI Agents SDK</code> &nbsp; <code>MCP</code> &nbsp; <code>Gradio</code> &nbsp; <code>Plotly</code></p>
+<p><a href="https://github.com/UniKishore/Equity-Trading-Simulation"><strong>Explore repository →</strong></a></p>
 
 </td></tr>
 </table>
@@ -54,8 +54,8 @@
 
 <table width="100%">
 <tr><td><p><strong>Languages</strong><br><code>Python</code> &nbsp; <code>Java</code> &nbsp; <code>C++</code> &nbsp; <code>JavaScript</code> &nbsp; <code>TypeScript</code> &nbsp; <code>SQL</code></p></td></tr>
-<tr><td><p><strong>Frameworks &amp; runtime</strong><br><code>React</code> &nbsp; <code>Next.js</code> &nbsp; <code>Spring Boot</code> &nbsp; <code>Node.js</code> &nbsp; <code>Tailwind CSS</code></p></td></tr>
-<tr><td><p><strong>AI &amp; LLM</strong><br><code>RAG</code> &nbsp; <code>MCP</code> &nbsp; <code>LangChain</code> &nbsp; <code>LangGraph</code> &nbsp; <code>CrewAI</code> &nbsp; <code>OpenAI Agents SDK</code> &nbsp; <code>Prompt engineering</code> &nbsp; <code>Function calling</code> &nbsp; <code>Embeddings</code> &nbsp; <code>ChromaDB</code> &nbsp; <code>Fine-tuning</code> &nbsp; <code>QLoRA</code></p></td></tr>
+<tr><td><p><strong>Frameworks &amp; runtime</strong><br><code>React</code> &nbsp; <code>Next.js</code> &nbsp; <code>Spring Boot</code> &nbsp; <code>Node.js</code> &nbsp; <code>Tailwind CSS</code> &nbsp; <code>FastAPI</code></p></td></tr>
+<tr><td><p><strong>AI &amp; LLM</strong><br><code>RAG</code> &nbsp; <code>MCP</code> &nbsp; <code>LangChain</code> &nbsp; <code>LangGraph</code> &nbsp; <code>CrewAI</code> &nbsp; <code>OpenAI Agents SDK</code> &nbsp; <code>Prompt engineering</code> &nbsp; <code>Function calling</code> &nbsp; <code>Embeddings</code> &nbsp; <code>ChromaDB</code> &nbsp; <code>Fine-tuning</code> &nbsp; <code>QLoRA</code> &nbsp; <code>PyTorch</code> &nbsp; <code>Transformers</code> &nbsp; <code>PEFT</code> &nbsp; <code>Sentence Transformers</code> &nbsp; <code>Model ensembling</code> &nbsp; <code>Modal</code></p></td></tr>
 </table>
 
 ## Current focus
